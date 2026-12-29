@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>CRC3D3_RenderDocPatcher</AssemblyName>
+    <Product>CRC3D3-RenderDocPatcher</Product>
+    <Version>0.0.2</Version>
+    <LangVersion>latest</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <!-- The output of both projects is in the folder above. -->
+    <BaseOutputPath>..\bin\patcher\</BaseOutputPath>
+    <RestoreAdditionalProjectSources>
+      https://api.nuget.org/v3/index.json;
+      https://nuget.bepinex.dev/v3/index.json
+    </RestoreAdditionalProjectSources>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\plugin\Settings.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Brings in Mono.Cecil transitively -->
+    <PackageReference Include="BepInEx.Core" Version="5.*" />
+  </ItemGroup>
+</Project>

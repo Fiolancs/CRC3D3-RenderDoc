@@ -1,0 +1,13 @@
+[*.cs]
+# Simplify null check: ?. skips Unity's check for destroyed objects.
+dotnet_diagnostic.IDE0031.severity = none
+
+# Explicit types instead of var.
+csharp_style_var_for_built_in_types = false
+csharp_style_var_when_type_is_apparent = false
+csharp_style_var_elsewhere = false
+dotnet_diagnostic.IDE0008.severity = warning
+
+# Namespaces follow the folders in src.
+dotnet_style_namespace_match_folder = true
+dotnet_diagnostic.IDE0130.severity = warning

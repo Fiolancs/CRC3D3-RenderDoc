@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="patcher/CRC3D3-RenderDocPatcher.csproj" />
+  <Project Path="plugin/CRC3D3-RenderDoc.csproj" />
+</Solution>
